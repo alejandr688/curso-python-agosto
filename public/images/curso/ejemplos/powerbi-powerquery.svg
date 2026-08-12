@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Power Query y limpieza de datos</title>
+  <desc id="desc">Placeholder de transformacion de datos en Power Query.</desc>
+  <rect width="1200" height="760" rx="28" fill="#fff7ed"/>
+  <rect x="70" y="70" width="1060" height="620" rx="18" fill="#fff" stroke="#fed7aa"/>
+  <text x="108" y="128" font-family="Inter, Arial, sans-serif" font-size="32" fill="#0f172a" font-weight="800">Power Query: limpiar y transformar</text>
+  <rect x="108" y="174" width="274" height="442" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="138" y="222" font-family="Inter, Arial, sans-serif" font-size="22" fill="#0f172a" font-weight="800">Pasos aplicados</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="19" fill="#334155">
+    <text x="138" y="280">1. Quitar duplicados</text><text x="138" y="338">2. Cambiar tipos</text><text x="138" y="396">3. Separar columnas</text><text x="138" y="454">4. Agrupar ventas</text><text x="138" y="512">5. Cargar modelo</text>
+  </g>
+  <rect x="422" y="174" width="670" height="442" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="18">
+    <rect x="454" y="220" width="606" height="48" rx="8" fill="#f59e0b"/>
+    <text x="482" y="251" fill="#fff" font-weight="800">Fecha</text><text x="642" y="251" fill="#fff" font-weight="800">Producto</text><text x="842" y="251" fill="#fff" font-weight="800">Total</text>
+    <text x="482" y="316" fill="#0f172a">2026-08-01</text><text x="642" y="316" fill="#0f172a">Laptop Pro</text><text x="842" y="316" fill="#0f172a">$24,000</text>
+    <text x="482" y="374" fill="#0f172a">2026-08-02</text><text x="642" y="374" fill="#0f172a">Mouse</text><text x="842" y="374" fill="#0f172a">$1,200</text>
+    <text x="482" y="432" fill="#0f172a">2026-08-03</text><text x="642" y="432" fill="#0f172a">Monitor</text><text x="842" y="432" fill="#0f172a">$8,900</text>
+    <rect x="454" y="486" width="606" height="58" rx="10" fill="#fff7ed"/>
+    <text x="482" y="523" fill="#9a3412" font-weight="800">Datos consistentes y listos para visualizacion</text>
+  </g>
+</svg>

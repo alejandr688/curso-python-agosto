@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Resultados de SQL</title>
+  <desc id="desc">Placeholder de tabla de resultados de SQL para analisis empresarial.</desc>
+  <rect width="1200" height="760" rx="28" fill="#f8fafc"/>
+  <rect x="70" y="70" width="1060" height="620" rx="18" fill="#fff" stroke="#e2e8f0"/>
+  <text x="108" y="128" font-family="Inter, Arial, sans-serif" font-size="32" fill="#0f172a" font-weight="800">SQL: resultados listos para analizar</text>
+  <rect x="108" y="174" width="984" height="74" rx="12" fill="#111827"/>
+  <text x="142" y="219" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#86efac">SELECT ciudad, COUNT(*) pedidos, SUM(total_venta) ventas FROM ventas GROUP BY ciudad;</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="20">
+    <rect x="108" y="300" width="984" height="62" rx="8" fill="#f1f5f9"/>
+    <text x="148" y="340" fill="#334155" font-weight="800">Ciudad</text><text x="392" y="340" fill="#334155" font-weight="800">Pedidos</text><text x="638" y="340" fill="#334155" font-weight="800">Ventas</text><text x="852" y="340" fill="#334155" font-weight="800">Decision</text>
+    <text x="148" y="420" fill="#0f172a">CDMX</text><text x="392" y="420" fill="#0f172a">512</text><text x="638" y="420" fill="#0f172a">$214,000</text><text x="852" y="420" fill="#16a34a">Priorizar</text>
+    <text x="148" y="492" fill="#0f172a">Guadalajara</text><text x="392" y="492" fill="#0f172a">328</text><text x="638" y="492" fill="#0f172a">$148,000</text><text x="852" y="492" fill="#f97316">Optimizar</text>
+    <text x="148" y="564" fill="#0f172a">Monterrey</text><text x="392" y="564" fill="#0f172a">226</text><text x="638" y="564" fill="#0f172a">$96,000</text><text x="852" y="564" fill="#7c3aed">Explorar</text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Dashboard profesional en Power BI</title>
+  <desc id="desc">Placeholder de dashboard con KPIs, graficas y segmentos para Power BI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#7c2d12" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+  <rect x="54" y="48" width="1092" height="660" rx="18" fill="#fff" stroke="#fed7aa" filter="url(#shadow)"/>
+  <text x="90" y="102" font-family="Inter, Arial, sans-serif" font-size="30" fill="#0f172a" font-weight="800">Dashboard ejecutivo - Power BI</text>
+  <rect x="90" y="132" width="210" height="72" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+  <rect x="326" y="132" width="210" height="72" rx="12" fill="#ecfdf5" stroke="#bbf7d0"/>
+  <rect x="562" y="132" width="210" height="72" rx="12" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <rect x="798" y="132" width="258" height="72" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="114" y="162" font-size="15" fill="#92400e">Ventas totales</text><text x="114" y="192" font-size="28" fill="#0f172a" font-weight="800">$512,430</text>
+    <text x="350" y="162" font-size="15" fill="#166534">Clientes</text><text x="350" y="192" font-size="28" fill="#0f172a" font-weight="800">328</text>
+    <text x="586" y="162" font-size="15" fill="#5b21b6">Ticket promedio</text><text x="586" y="192" font-size="28" fill="#0f172a" font-weight="800">$412</text>
+    <text x="822" y="162" font-size="15" fill="#075985">Categoria lider</text><text x="822" y="192" font-size="28" fill="#0f172a" font-weight="800">Tecnologia</text>
+  </g>
+  <rect x="90" y="240" width="454" height="270" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <text x="120" y="278" font-family="Inter, Arial, sans-serif" font-size="21" fill="#0f172a" font-weight="700">Ventas por mes</text>
+  <g stroke="#e2e8f0"><line x1="126" y1="456" x2="506" y2="456"/><line x1="126" y1="400" x2="506" y2="400"/><line x1="126" y1="344" x2="506" y2="344"/></g>
+  <polyline points="146,430 204,392 262,416 320,354 378,372 436,310 494,292" fill="none" stroke="#7c3aed" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="url(#gold)"><rect x="150" y="410" width="30" height="46" rx="6"/><rect x="210" y="378" width="30" height="78" rx="6"/><rect x="270" y="394" width="30" height="62" rx="6"/><rect x="330" y="336" width="30" height="120" rx="6"/><rect x="390" y="352" width="30" height="104" rx="6"/><rect x="450" y="298" width="30" height="158" rx="6"/></g>
+  <rect x="578" y="240" width="218" height="270" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <text x="608" y="278" font-family="Inter, Arial, sans-serif" font-size="21" fill="#0f172a" font-weight="700">Categoria</text>
+  <circle cx="686" cy="384" r="82" fill="none" stroke="#e2e8f0" stroke-width="42"/>
+  <path d="M686 302a82 82 0 0 1 74 118" fill="none" stroke="#f59e0b" stroke-width="42"/>
+  <path d="M760 420a82 82 0 0 1-116 36" fill="none" stroke="#16a34a" stroke-width="42"/>
+  <path d="M644 456a82 82 0 0 1 42-154" fill="none" stroke="#7c3aed" stroke-width="42"/>
+  <rect x="830" y="240" width="226" height="270" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <text x="860" y="278" font-family="Inter, Arial, sans-serif" font-size="21" fill="#0f172a" font-weight="700">Top ciudades</text>
+  <g fill="#0f766e" font-family="Inter, Arial, sans-serif" font-size="17">
+    <rect x="864" y="322" width="146" height="22" rx="6"/><text x="864" y="372" fill="#334155">CDMX</text>
+    <rect x="864" y="390" width="118" height="22" rx="6"/><text x="864" y="440" fill="#334155">Guadalajara</text>
+    <rect x="864" y="458" width="86" height="22" rx="6"/><text x="864" y="508" fill="#334155">Monterrey</text>
+  </g>
+  <rect x="90" y="546" width="966" height="90" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="18" fill="#334155">
+    <text x="120" y="602">Segmentadores: fecha, categoria, ciudad y producto</text>
+    <text x="666" y="602">Modelo de datos + DAX + KPIs</text>
+  </g>
+</svg>

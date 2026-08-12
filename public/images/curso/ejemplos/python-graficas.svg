@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Graficas con Python</title>
+  <desc id="desc">Placeholder de visualizaciones creadas con Python.</desc>
+  <rect width="1200" height="760" rx="28" fill="#f5f3ff"/>
+  <rect x="70" y="70" width="1060" height="620" rx="18" fill="#fff" stroke="#ddd6fe"/>
+  <text x="108" y="128" font-family="Inter, Arial, sans-serif" font-size="32" fill="#0f172a" font-weight="800">Python: visualizaciones para decisiones</text>
+  <rect x="108" y="178" width="472" height="406" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <text x="140" y="226" font-family="Inter, Arial, sans-serif" font-size="22" fill="#0f172a" font-weight="800">Ventas mensuales</text>
+  <g stroke="#e2e8f0"><line x1="152" y1="526" x2="530" y2="526"/><line x1="152" y1="454" x2="530" y2="454"/><line x1="152" y1="382" x2="530" y2="382"/><line x1="152" y1="310" x2="530" y2="310"/></g>
+  <polyline points="168,500 222,458 276,468 330,398 384,418 438,342 506,290" fill="none" stroke="#7c3aed" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="620" y="178" width="472" height="406" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <text x="652" y="226" font-family="Inter, Arial, sans-serif" font-size="22" fill="#0f172a" font-weight="800">Comparativo por categoria</text>
+  <g fill="#0f766e"><rect x="674" y="444" width="58" height="82" rx="8"/><rect x="770" y="356" width="58" height="170" rx="8"/><rect x="866" y="404" width="58" height="122" rx="8"/><rect x="962" y="308" width="58" height="218" rx="8"/></g>
+  <g font-family="Inter, Arial, sans-serif" font-size="17" fill="#64748b">
+    <text x="666" y="558">Ropa</text><text x="754" y="558">Tech</text><text x="850" y="558">Hogar</text><text x="946" y="558">Oficina</text>
+  </g>
+</svg>

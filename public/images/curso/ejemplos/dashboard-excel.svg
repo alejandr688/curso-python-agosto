@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Dashboard de ventas en Excel</title>
+  <desc id="desc">Placeholder profesional con KPIs, tabla y grafica mensual para una captura de Excel.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eefcf6"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" x2="1">
+      <stop offset="0" stop-color="#16a34a"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0f172a" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+  <rect x="54" y="52" width="1092" height="656" rx="18" fill="#fff" stroke="#dbe7df" filter="url(#shadow)"/>
+  <rect x="54" y="52" width="1092" height="82" rx="18" fill="#0f766e"/>
+  <text x="92" y="105" font-family="Inter, Arial, sans-serif" font-size="28" fill="#fff" font-weight="700">Dashboard de ventas - Excel</text>
+  <text x="947" y="105" font-family="Inter, Arial, sans-serif" font-size="18" fill="#d1fae5">Actualizado: Ago 2026</text>
+
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="92" y="166" width="226" height="122" rx="14" fill="#ecfdf5" stroke="#bbf7d0"/>
+    <text x="116" y="205" font-size="18" fill="#166534">Ventas totales</text>
+    <text x="116" y="250" font-size="38" fill="#0f172a" font-weight="800">$512,430</text>
+    <text x="116" y="274" font-size="16" fill="#16a34a">+24.7% vs periodo anterior</text>
+
+    <rect x="348" y="166" width="226" height="122" rx="14" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="372" y="205" font-size="18" fill="#9a3412">Ticket promedio</text>
+    <text x="372" y="250" font-size="38" fill="#0f172a" font-weight="800">$412</text>
+    <text x="372" y="274" font-size="16" fill="#f97316">1,245 pedidos</text>
+
+    <rect x="604" y="166" width="226" height="122" rx="14" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text x="628" y="205" font-size="18" fill="#5b21b6">Producto lider</text>
+    <text x="628" y="250" font-size="34" fill="#0f172a" font-weight="800">Laptop Pro</text>
+    <text x="628" y="274" font-size="16" fill="#7c3aed">18% de participacion</text>
+
+    <rect x="860" y="166" width="226" height="122" rx="14" fill="#f0f9ff" stroke="#bae6fd"/>
+    <text x="884" y="205" font-size="18" fill="#075985">Margen bruto</text>
+    <text x="884" y="250" font-size="38" fill="#0f172a" font-weight="800">38.4%</text>
+    <text x="884" y="274" font-size="16" fill="#0284c7">KPI principal</text>
+  </g>
+
+  <rect x="92" y="326" width="612" height="318" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="120" y="368" font-family="Inter, Arial, sans-serif" font-size="22" fill="#0f172a" font-weight="700">Ventas por mes</text>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="128" y1="594" x2="664" y2="594"/>
+    <line x1="128" y1="536" x2="664" y2="536"/>
+    <line x1="128" y1="478" x2="664" y2="478"/>
+    <line x1="128" y1="420" x2="664" y2="420"/>
+  </g>
+  <g fill="url(#green)">
+    <rect x="152" y="492" width="42" height="102" rx="8"/>
+    <rect x="232" y="454" width="42" height="140" rx="8"/>
+    <rect x="312" y="432" width="42" height="162" rx="8"/>
+    <rect x="392" y="398" width="42" height="196" rx="8"/>
+    <rect x="472" y="372" width="42" height="222" rx="8"/>
+    <rect x="552" y="344" width="42" height="250" rx="8"/>
+  </g>
+  <polyline points="173,512 253,466 333,448 413,410 493,388 573,350" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" fill="#64748b">
+    <text x="156" y="625">Ene</text><text x="236" y="625">Feb</text><text x="316" y="625">Mar</text><text x="396" y="625">Abr</text><text x="476" y="625">May</text><text x="556" y="625">Jun</text>
+  </g>
+
+  <rect x="734" y="326" width="352" height="318" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="762" y="368" font-family="Inter, Arial, sans-serif" font-size="22" fill="#0f172a" font-weight="700">Tabla dinamica</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="17">
+    <rect x="762" y="398" width="296" height="42" rx="8" fill="#f1f5f9"/>
+    <text x="784" y="425" fill="#334155" font-weight="700">Categoria</text>
+    <text x="946" y="425" fill="#334155" font-weight="700">Ventas</text>
+    <text x="784" y="478" fill="#0f172a">Tecnologia</text>
+    <text x="946" y="478" fill="#0f172a">$185,000</text>
+    <text x="784" y="526" fill="#0f172a">Hogar</text>
+    <text x="946" y="526" fill="#0f172a">$132,000</text>
+    <text x="784" y="574" fill="#0f172a">Ropa</text>
+    <text x="946" y="574" fill="#0f172a">$98,000</text>
+  </g>
+  <g fill="none" stroke-width="12" stroke-linecap="round">
+    <circle cx="1012" cy="530" r="58" stroke="#dbeafe"/>
+    <path d="M1012 472a58 58 0 0 1 50 88" stroke="#7c3aed"/>
+    <path d="M1062 560a58 58 0 0 1-86 20" stroke="#16a34a"/>
+    <path d="M976 580a58 58 0 0 1 36-108" stroke="#f97316"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Proyecto final para portafolio</title>
+  <desc id="desc">Placeholder de flujo de proyecto final de base de datos a portafolio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".55" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fff7ed"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0f172a" flood-opacity=".11"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+  <text x="76" y="100" font-family="Inter, Arial, sans-serif" font-size="34" fill="#0f172a" font-weight="850">Proyecto final para portafolio</text>
+  <text x="76" y="142" font-family="Inter, Arial, sans-serif" font-size="22" fill="#475569">De una base empresarial a conclusiones claras y un dashboard presentable.</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" text-anchor="middle">
+    <rect x="70" y="208" width="220" height="86" rx="14" fill="#ecfdf5" stroke="#bbf7d0" filter="url(#shadow)"/>
+    <text x="180" y="258" fill="#166534">BASE DE DATOS</text>
+    <rect x="358" y="208" width="220" height="86" rx="14" fill="#f8fafc" stroke="#e2e8f0" filter="url(#shadow)"/>
+    <text x="468" y="258" fill="#334155">LIMPIEZA</text>
+    <rect x="646" y="208" width="220" height="86" rx="14" fill="#f5f3ff" stroke="#ddd6fe" filter="url(#shadow)"/>
+    <text x="756" y="258" fill="#5b21b6">ESTADISTICA</text>
+    <rect x="934" y="208" width="196" height="86" rx="14" fill="#fff7ed" stroke="#fed7aa" filter="url(#shadow)"/>
+    <text x="1032" y="258" fill="#9a3412">SQL</text>
+    <path d="M296 251h56" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/><path d="M344 238l15 13-15 13" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M584 251h56" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/><path d="M632 238l15 13-15 13" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M872 251h56" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/><path d="M920 238l15 13-15 13" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="70" y="386" width="220" height="86" rx="14" fill="#eff6ff" stroke="#bfdbfe" filter="url(#shadow)"/>
+    <text x="180" y="436" fill="#1d4ed8">PYTHON</text>
+    <rect x="358" y="386" width="220" height="86" rx="14" fill="#fffbeb" stroke="#fde68a" filter="url(#shadow)"/>
+    <text x="468" y="436" fill="#92400e">POWER BI</text>
+    <rect x="646" y="386" width="220" height="86" rx="14" fill="#f0fdfa" stroke="#99f6e4" filter="url(#shadow)"/>
+    <text x="756" y="436" fill="#0f766e">CONCLUSIONES</text>
+    <rect x="934" y="386" width="196" height="86" rx="14" fill="#fdf2f8" stroke="#fbcfe8" filter="url(#shadow)"/>
+    <text x="1032" y="436" fill="#be185d">PORTAFOLIO</text>
+    <path d="M296 429h56" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/><path d="M344 416l15 13-15 13" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M584 429h56" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/><path d="M632 416l15 13-15 13" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M872 429h56" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/><path d="M920 416l15 13-15 13" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="76" y="552" width="1048" height="96" rx="16" fill="#fff" stroke="#e2e8f0"/>
+  <text x="110" y="594" font-family="Inter, Arial, sans-serif" font-size="22" fill="#0f172a" font-weight="800">Entregable</text>
+  <text x="110" y="628" font-family="Inter, Arial, sans-serif" font-size="20" fill="#475569">Analisis completo con limpieza, KPIs, visualizaciones, dashboard, interpretacion y recomendaciones.</text>
+</svg>

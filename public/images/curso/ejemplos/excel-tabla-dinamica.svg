@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Tabla dinamica en Excel</title>
+  <desc id="desc">Placeholder de tabla dinamica y segmentadores de Excel.</desc>
+  <rect width="1200" height="760" rx="28" fill="#f8fafc"/>
+  <rect x="72" y="72" width="1056" height="616" rx="18" fill="#fff" stroke="#dbe7df"/>
+  <text x="108" y="124" font-family="Inter, Arial, sans-serif" font-size="31" fill="#0f172a" font-weight="800">Excel: tabla dinamica y segmentadores</text>
+  <rect x="108" y="170" width="282" height="430" rx="14" fill="#ecfdf5" stroke="#bbf7d0"/>
+  <text x="138" y="218" font-family="Inter, Arial, sans-serif" font-size="22" fill="#166534" font-weight="800">Segmentadores</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="19" fill="#0f172a">
+    <rect x="138" y="250" width="206" height="48" rx="9" fill="#fff"/><text x="164" y="281">Categoria</text>
+    <rect x="138" y="322" width="206" height="48" rx="9" fill="#fff"/><text x="164" y="353">Ciudad</text>
+    <rect x="138" y="394" width="206" height="48" rx="9" fill="#fff"/><text x="164" y="425">Producto</text>
+    <rect x="138" y="466" width="206" height="48" rx="9" fill="#fff"/><text x="164" y="497">Mes</text>
+  </g>
+  <rect x="430" y="170" width="622" height="430" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="18">
+    <rect x="462" y="214" width="558" height="48" rx="8" fill="#0f766e"/>
+    <text x="490" y="246" fill="#fff" font-weight="800">Fila</text><text x="690" y="246" fill="#fff" font-weight="800">Ventas</text><text x="860" y="246" fill="#fff" font-weight="800">Margen</text>
+    <text x="490" y="306" fill="#0f172a">Tecnologia</text><text x="690" y="306" fill="#0f172a">$185,000</text><text x="860" y="306" fill="#16a34a">41%</text>
+    <text x="490" y="364" fill="#0f172a">Hogar</text><text x="690" y="364" fill="#0f172a">$132,000</text><text x="860" y="364" fill="#16a34a">34%</text>
+    <text x="490" y="422" fill="#0f172a">Ropa</text><text x="690" y="422" fill="#0f172a">$98,000</text><text x="860" y="422" fill="#16a34a">28%</text>
+    <rect x="462" y="468" width="558" height="52" rx="8" fill="#f1f5f9"/>
+    <text x="490" y="502" fill="#0f172a" font-weight="800">Total general</text><text x="690" y="502" fill="#0f172a" font-weight="800">$415,000</text>
+  </g>
+</svg>

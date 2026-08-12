@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Consultas SQL para responder preguntas empresariales</title>
+  <desc id="desc">Placeholder de editor SQL con consulta y tabla de resultados.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#111827" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+  <rect x="68" y="70" width="1064" height="620" rx="18" fill="#0f172a" filter="url(#shadow)"/>
+  <rect x="68" y="70" width="1064" height="58" rx="18" fill="#111827"/>
+  <circle cx="108" cy="100" r="9" fill="#ef4444"/>
+  <circle cx="138" cy="100" r="9" fill="#f59e0b"/>
+  <circle cx="168" cy="100" r="9" fill="#22c55e"/>
+  <text x="210" y="107" font-family="Inter, Arial, sans-serif" font-size="18" fill="#cbd5e1">empresa_ventas.sql</text>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="27">
+    <text x="118" y="180" fill="#93c5fd">SELECT</text>
+    <text x="118" y="226" fill="#e2e8f0">    categoria,</text>
+    <text x="118" y="272" fill="#fbbf24">    SUM</text><text x="188" y="272" fill="#e2e8f0">(total_venta) AS ventas_totales</text>
+    <text x="118" y="318" fill="#93c5fd">FROM</text><text x="190" y="318" fill="#e2e8f0"> ventas</text>
+    <text x="118" y="364" fill="#93c5fd">GROUP BY</text><text x="250" y="364" fill="#e2e8f0"> categoria</text>
+    <text x="118" y="410" fill="#93c5fd">ORDER BY</text><text x="260" y="410" fill="#e2e8f0"> ventas_totales </text><text x="554" y="410" fill="#93c5fd">DESC</text><text x="618" y="410" fill="#e2e8f0">;</text>
+  </g>
+
+  <rect x="690" y="162" width="374" height="274" rx="16" fill="#1e293b" stroke="#334155"/>
+  <text x="724" y="204" font-family="Inter, Arial, sans-serif" font-size="22" fill="#fff" font-weight="700">Resultado</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="19">
+    <rect x="724" y="232" width="306" height="48" rx="8" fill="#334155"/>
+    <text x="748" y="263" fill="#e2e8f0" font-weight="700">Categoria</text>
+    <text x="904" y="263" fill="#e2e8f0" font-weight="700">Ventas</text>
+    <text x="748" y="324" fill="#f8fafc">Tecnologia</text>
+    <text x="904" y="324" fill="#86efac">$185,000</text>
+    <text x="748" y="372" fill="#f8fafc">Hogar</text>
+    <text x="904" y="372" fill="#86efac">$132,000</text>
+    <text x="748" y="420" fill="#f8fafc">Ropa</text>
+    <text x="904" y="420" fill="#86efac">$98,000</text>
+  </g>
+
+  <rect x="118" y="492" width="946" height="118" rx="14" fill="#ffffff" opacity=".96"/>
+  <text x="148" y="536" font-family="Inter, Arial, sans-serif" font-size="24" fill="#0f172a" font-weight="800">Pregunta empresarial</text>
+  <text x="148" y="576" font-family="Inter, Arial, sans-serif" font-size="22" fill="#334155">¿Que categorias generan mas ventas y donde conviene enfocar la estrategia?</text>
+</svg>
